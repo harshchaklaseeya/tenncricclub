@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TENN-CRIC-CLUB · Sports &amp; Tournament Management App</title>
+  <meta name="description" content="Android app built for sports clubs to organize tournaments, coordinate teams, vote for captains, and manage venues online." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #f3faf7;
+      --card: #ffffff;
+      --ink: #0f2922;
+      --muted: #4b6b62;
+      --line: #d4e8e0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg, #dff5ec 0%, var(--bg) 45%, #ffffff 100%);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding-bottom: 2rem;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.625rem; font-weight: 700; text-decoration: none; color: inherit; }
+    .back {
+      display: inline-flex; align-items: center; gap: 0.375rem;
+      padding: 0.5rem 1rem; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); text-decoration: none; font-size: 0.875rem; font-weight: 500;
+    }
+    .back:hover { border-color: var(--accent); color: var(--accent); }
+    .hero { padding: 2rem 0 2.5rem; }
+    .badge {
+      display: inline-block; padding: 0.25rem 0.75rem; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); font-size: 0.8125rem; font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1rem; }
+    .lead { font-size: 1.125rem; color: var(--muted); max-width: 42rem; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem; margin-top: 2.5rem;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.5rem;
+    }
+    .card h2 { font-size: 1.125rem; margin-bottom: 0.5rem; color: var(--ink); }
+    .card p { font-size: 0.95rem; color: var(--muted); }
+    .stack {
+      margin-top: 2.5rem; padding: 1.5rem; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; }
+    .chips li {
+      padding: 0.25rem 0.75rem; border-radius: 999px; background: var(--bg);
+      border: 1px solid var(--line); font-size: 0.875rem; color: var(--muted);
+    }
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="#top" class="brand">
+        <img src="./favicon.svg" alt="" width="28" height="28" />
+        <span>TENN-CRIC-CLUB</span>
+      </a>
+      <a href="https://harshchaklaseeya.github.io/" class="back">← Back to Portfolio</a>
+    </header>
+
+    <main id="top" class="hero">
+      <span class="badge">Diploma Final Year Project · Android</span>
+      <h1>Organize tennis &amp; cricket tournaments online.</h1>
+      <p class="lead">
+        TENN-CRIC-CLUB is an Android application built for sports clubs to coordinate teams,
+        run transparent captainship elections, and manage match venues and schedules in one place.
+      </p>
+
+      <section class="grid" aria-label="Key Features">
+        <article class="card">
+          <h2>In-App Team Chat</h2>
+          <p>Real-time messaging for players and organizers to coordinate match timings, lineups, and tournament updates.</p>
+        </article>
+        <article class="card">
+          <h2>Online Captainship Voting</h2>
+          <p>Built-in digital voting system allowing club members to nominate and elect team captains fairly.</p>
+        </article>
+        <article class="card">
+          <h2>Venue &amp; Schedule Management</h2>
+          <p>Centralized ground booking and match timetable tracking so teams never miss a fixture or venue change.</p>
+        </article>
+      </section>
+
+      <section class="stack">
+        <div>
+          <strong>Tech Stack</strong>
+          <p style="color: var(--muted); font-size: 0.9rem;">Native Android application built by Harsh Chaklasiya</p>
+        </div>
+        <ul class="chips">
+          <li>Android</li>
+          <li>Java</li>
+          <li>XML Layouts</li>
+          <li>Android Studio</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>© 2026 Harsh Chaklasiya · TENN-CRIC-CLUB</footer>
+  </div>
+</body>
+</html>
